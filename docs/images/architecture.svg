@@ -1,0 +1,52 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1250' height='366' viewBox='0 0 1250 366'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#475569'/></marker></defs>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='30' y='38' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='20' font-weight='700' fill='#0f172a'>ETABS tower pipeline: DWG to design package</text>
+<text x='145.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>INPUT</text>
+<rect x='30' y='137.0' width='230' height='64' rx='10' fill='#eef2ff' stroke='#6366f1' stroke-width='1.5'/>
+<text x='145.0' y='164.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Architect&#x27;s DWG</text>
+<text x='145.0' y='183.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>exported to DXF</text>
+<rect x='30' y='227.0' width='230' height='64' rx='10' fill='#eef2ff' stroke='#6366f1' stroke-width='1.5'/>
+<text x='145.0' y='254.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Site + code data</text>
+<text x='145.0' y='273.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>agR, soil, EN values</text>
+<text x='465.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>MODEL (PYTHON -&gt; ETABS COM)</text>
+<rect x='350' y='92.0' width='230' height='64' rx='10' fill='#ecfeff' stroke='#0891b2' stroke-width='1.5'/>
+<text x='465.0' y='119.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>s01 geometry</text>
+<text x='465.0' y='138.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>ezdxf -&gt; geometry.json</text>
+<rect x='350' y='182.0' width='230' height='64' rx='10' fill='#ecfeff' stroke='#0891b2' stroke-width='1.5'/>
+<text x='465.0' y='209.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>s02 build model</text>
+<text x='465.0' y='228.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>comtypes, ETABS 22.5</text>
+<rect x='350' y='272.0' width='230' height='64' rx='10' fill='#ecfeff' stroke='#0891b2' stroke-width='1.5'/>
+<text x='465.0' y='299.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>s03 loads + spectrum</text>
+<text x='465.0' y='318.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>EN 1990 combos, Ritz modal</text>
+<text x='785.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>ANALYSIS + CHECKS</text>
+<rect x='670' y='92.0' width='230' height='64' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/>
+<text x='785.0' y='119.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>s04 seismic</text>
+<text x='785.0' y='138.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>regularity, q, drift, theta</text>
+<rect x='670' y='182.0' width='230' height='64' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/>
+<text x='785.0' y='209.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>s05 member checks</text>
+<text x='785.0' y='228.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>EC2 design, DCM walls, raft</text>
+<rect x='670' y='272.0' width='230' height='64' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/>
+<text x='785.0' y='299.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Sensitivity + pushover</text>
+<text x='785.0' y='318.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>variants, N2, staged</text>
+<text x='1105.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>DELIVERABLES</text>
+<rect x='990' y='92.0' width='230' height='64' rx='10' fill='#fff7ed' stroke='#ea580c' stroke-width='1.5'/>
+<text x='1105.0' y='119.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Report DOCX + PDF</text>
+<text x='1105.0' y='138.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>python-docx, figures</text>
+<rect x='990' y='182.0' width='230' height='64' rx='10' fill='#fff7ed' stroke='#ea580c' stroke-width='1.5'/>
+<text x='1105.0' y='209.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Drawings + rebar DXF/DWG</text>
+<text x='1105.0' y='228.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>K-01..08, A-01..06</text>
+<rect x='990' y='272.0' width='230' height='64' rx='10' fill='#fff7ed' stroke='#ea580c' stroke-width='1.5'/>
+<text x='1105.0' y='299.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>IFC4 + 3D HTML</text>
+<text x='1105.0' y='318.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>ifcopenshell, three.js</text>
+<path d='M260 169.0 C305.0 169.0 305.0 124.0 350 124.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M260 259.0 C305.0 259.0 305.0 304.0 350 304.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M465.0 156.0 C465.0 156.0 465.0 182.0 465.0 182.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M465.0 246.0 C465.0 246.0 465.0 272.0 465.0 272.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M580 304.0 C625.0 304.0 625.0 124.0 670 124.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M785.0 156.0 C785.0 156.0 785.0 182.0 785.0 182.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M785.0 246.0 C785.0 246.0 785.0 272.0 785.0 272.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M900 124.0 C945.0 124.0 945.0 124.0 990 124.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M900 214.0 C945.0 214.0 945.0 214.0 990 214.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M900 304.0 C945.0 304.0 945.0 304.0 990 304.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+</svg>
