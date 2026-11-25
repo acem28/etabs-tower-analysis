@@ -1,0 +1,16 @@
+[project]
+name = "tower21-etabs"
+version = "0.1.0"
+description = "Tower 21: ETABS model build, analysis and report scripts"
+requires-python = ">=3.12"
+dependencies = [
+    "comtypes>=1.4",
+    "ezdxf>=1.4",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "python-docx",
+    "openpyxl",
+    "scipy",
+    "ifcopenshell>=0.9.0.post1",
+]

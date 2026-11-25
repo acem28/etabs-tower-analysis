@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Project data and ETABS models stay local (client geometry, multi-GB analysis files)
+data/
+model/
+report/
+figures/
+*.EDB
+*.$et
+*.e2k
+*.dxf
+*.dwg
+*.ifc
+*.tmp
+~$*
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
